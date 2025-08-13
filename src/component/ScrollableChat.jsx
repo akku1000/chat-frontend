@@ -13,7 +13,7 @@ const ScrollableChat = ({ messages }) => {
   }, [messages]);
 
   return (
-    <Box maxH="400px" overflowY="auto" px={3}>
+    <Box width="100%" display="flex" flexDirection="column">
       {messages &&
         messages.map((m, i) => (
           <div style={{ display: "flex" }} key={m._id}>
@@ -24,7 +24,7 @@ const ScrollableChat = ({ messages }) => {
             <span
               style={{
                 backgroundColor:
-                  m.sender._id === user._id ? "#BEE3F8" : "#B9F5D0",
+                  m.sender._id === user._id ? "#fa9898ff" : "#145b71ff",
                 marginLeft: isSameSenderMargin(messages, m, i, user._id),
                 marginTop: isSameUser(messages, m, i, user._id) ? 3 : 10,
                 borderRadius: "20px",

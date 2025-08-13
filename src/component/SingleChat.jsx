@@ -165,7 +165,7 @@ const sendMessage=async(event)=>{
 }
 
   return (
-    <div>
+    <div  style={{ width:"100%"}}>
     {/* <Box height="10" bg="cyan"> */}
        {selectedChat?(
         <>
@@ -208,15 +208,15 @@ const sendMessage=async(event)=>{
         </Text>
 
         <Box
-            display="flex"
-            flexDir="column"
-            justifyContent="flex-end"
-            p={3}
-            w="100%"
-            bg="black"
-            h="100%"
-            borderRadius="lg"
-            overflowY="hidden">
+  display="flex"
+  flexDirection="column"
+  justifyContent="space-between"
+  height="75vh"
+  width="100%"
+  padding="1rem"
+  background="black"
+  borderRadius="lg"
+  overflowY="auto">
               
             {loading ? (
               <Spinner size="xl" />
@@ -226,7 +226,7 @@ const sendMessage=async(event)=>{
               </div>
             )}
 
-       <Fieldset.Root size="lg" maxW="md">
+       <Fieldset.Root size="lg" width="100%">
         <Field.Root onKeyDown={sendMessage}>
            {istyping ? (
                 <div>

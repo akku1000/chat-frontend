@@ -190,7 +190,7 @@ const accessChat=async(userId)=>{
               <Menu.Positioner>
                 <Menu.Content>
                   <ProfileModal user={user}>
-                    <Menu.Item value="account">My Profile</Menu.Item>
+                    <Menu.Item value="account"></Menu.Item>
                   </ProfileModal>
                   <Menu.Item value="logout" onClick={logoutHandler}>
                     Logout
